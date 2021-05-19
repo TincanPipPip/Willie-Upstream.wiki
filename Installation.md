@@ -40,7 +40,7 @@ git update-index --assume-unchanged .ddev/config.yaml
 ```
 ddev import-db
 ```
-_note - this command will then ask you to direct it to the downloaded file, can simply following the prompts_
+_Note - this command will then ask you to direct it to the downloaded file, can simply following the prompts_
 
 17. Replace the database url with your local one, e.g.
 ```
