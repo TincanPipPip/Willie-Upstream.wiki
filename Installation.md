@@ -36,7 +36,7 @@ project: <pantheon_site_name>.dev
 git update-index --assume-unchanged .ddev/config.yaml
 ```
 15. Duplicate `wp-config-ddev.php` and rename to `wp-config-local.php`
-16. Download & install database from Pantheon to your local `ddev` instance, e.g.
+16. Download database SQL file from Pantheon, then import to your local `ddev` instance, e.g.
 ```
 ddev import-db
 ```
