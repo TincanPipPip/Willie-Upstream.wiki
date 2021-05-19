@@ -31,16 +31,20 @@ web_environment: ['TERMINUS_MACHINE_TOKEN=xxxxxxxxxxxxxxxxxxxxxxxxx']
 project: <pantheon_site_name>.dev
 ```
 13. Run `ddev restart`
-14. Duplicate `wp-config-ddev.php` and rename to `wp-config-local.php`
-15. Download & install database from Pantheon to your local `ddev` instance, ensuring you replace the database url with your local one, e.g.
+14. Ensure your changes to `./.ddev/config.yaml` aren't tracked in the repo, i.e.
+```
+git update-index --assume-unchanged .ddev/config.yaml
+```
+15. Duplicate `wp-config-ddev.php` and rename to `wp-config-local.php`
+16. Download & install database from Pantheon to your local `ddev` instance, ensuring you replace the database url with your local one, e.g.
 ```
 ddev wp search-replace dev-x.pantheonsite.io x.ddev.site
 ```
-16. Update `./webpack.mix.js` L10 to contain your local development url, e.g.
+17. Update `./webpack.mix.js` L10 to contain your local development url, e.g.
 ```js
 const hostname = '<site_name>.ddev.site'
 ```
-17. Add, commit & push all changes to the repo 🍻
+18. Add, commit & push all changes to the repo 🍻
 
 ### WP-CLI & composer
 - Using WP-CLI & composer commands via `ddev` is just a case of running `ddev composer x` or `ddev wp y`
