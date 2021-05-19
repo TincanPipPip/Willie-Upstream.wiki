@@ -40,7 +40,7 @@ git update-index --assume-unchanged .ddev/config.yaml
 ```
 ddev import-db
 ```
-* note - this command will then ask you to direct it to the downloaded file, can simply following the prompts *
+__note - this command will then ask you to direct it to the downloaded file, can simply following the prompts__
 17. Replace the database url with your local one, e.g.
 ```
 ddev wp search-replace dev-x.pantheonsite.io x.ddev.site
